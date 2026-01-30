@@ -312,14 +312,14 @@ export default function Home() {
               Book a 20-minute demo. We'll show you how it works, answer your questions, and see if it's a fit.
             </p>
             <a
-              href="mailto:demo@aegis-ai.com"
+              href="mailto:aegis.rfp.demo@gmail.com"
               className="group inline-flex items-center gap-3 px-10 py-5 bg-gradient-to-r from-blue-500 to-purple-500 text-white font-semibold rounded-full hover:opacity-90 transition-opacity text-lg"
             >
               Book a Demo
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
             <p className="mt-6 text-stone-dim text-sm">
-              Or reach out: demo@aegis-ai.com
+              Or reach out: aegis.rfp.demo@gmail.com
             </p>
           </motion.div>
         </div>
